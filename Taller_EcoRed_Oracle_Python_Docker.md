@@ -267,8 +267,14 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | NIT | 900123456-1 |
 | Ciudad | Bogotá |
 | Sector | Reciclaje |
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c7e64306-c01b-43ba-84db-f49d26d8b74a" />
+
 
 Pulsa **Guardar empresa**.
+<img width="1910" height="1079" alt="image" src="https://github.com/user-attachments/assets/b35fd9d1-e061-4dbb-a91f-99eadba4b868" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2df3b69a-4b46-493d-b9d0-51bdf115a26c" />
+
+
 
 ### Paso 4.4. Registrar un material
 
