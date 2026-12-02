@@ -160,6 +160,7 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 
 ## Fase 2. Clonar el código fuente
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ea2d5588-a649-4294-a0b2-dadb82b7cdaf" />
+Aqui hice fue bajar el archivo .md y subirlo a mi git hub
 
 
 ### Paso 2.1. Clonar el repositorio
