@@ -289,6 +289,9 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9de00802-1202-49f5-87d2-73c389f21940" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e8b6aa69-a314-4639-8b3a-fb3af1e96f30" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d0adcc85-4db3-47c3-8e74-136345b73704" />
 
 ### Paso 4.5. Verificar la información en Oracle
 
@@ -300,12 +303,16 @@ SELECT * FROM materiales;
 ```
 
 Comprueba la relación entre ambas tablas:
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8074fc6d-c6dc-4d0b-bfde-ecfc88788bae" />
+
 
 ```sql
 SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9b5144fd-9f31-46f5-b3c0-38e86f16c1dd" />
+
 
 Detén el backend con `Ctrl+C`.
 
@@ -327,6 +334,8 @@ CMD ["python", "app.py"]
 ```
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/63df1b4e-3de4-4e6a-82fe-6c490ebc19d9" />
+
 
 ### Paso 5.2. Construir la imagen
 
