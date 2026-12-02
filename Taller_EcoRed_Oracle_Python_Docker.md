@@ -164,6 +164,9 @@ Aqui hice fue bajar el archivo .md y subirlo a mi git hub
 
 
 ### Paso 2.1. Clonar el repositorio
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/19be07e1-00d3-49dc-b832-ef2e475e2cad" />
+uTILICE LOS COMANDO PARA CLONAR EL REPOSITORYIO
+
 
 En PowerShell (terminal de VS Code), una vez publicado por el docente:
 
@@ -174,6 +177,9 @@ code .
 ```
 
 ### Paso 2.2. Identificar los archivos
+<img width="308" height="340" alt="image" src="https://github.com/user-attachments/assets/1db53c39-f680-48ea-ae64-223066006d52" />
+IDENTIFIQUE LOS ARCHIVOS
+
 
 ```text
 ecored-oracle/
@@ -191,6 +197,9 @@ ecored-oracle/
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
 ## Fase 3. Configurar la conexión a Oracle
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/df37a871-5485-4dfb-8942-7221c15be157" />
+ACA SAQUE LOS DSN DE ORACLE PARA PONERLOS .ENV Y COLOQUE LA CLAVE DE LA db
+
 
 ### Paso 3.1. Obtener la cadena de conexión
 
