@@ -228,8 +228,12 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
 ## Fase 4. Ejecutar y probar desde VS Code
+<img width="1919" height="1069" alt="Captura de pantalla 2026-12-02 152606" src="https://github.com/user-attachments/assets/6061d347-e39d-4cac-bb9f-c68f005922d0" />
+EJECUTE Y PROBE
 
 ### Paso 4.1. Instalar las dependencias
+<img width="1919" height="1071" alt="Captura de pantalla 2026-12-02 152203" src="https://github.com/user-attachments/assets/d88fbf4b-8e6c-4178-847c-4e986a6e57a2" />
+INSTALE TODAS LAS VERSIONES Y DEPENDENCIAS QUE NECESITABA
 
 ```powershell
 py -3.12 -m venv .venv
@@ -237,6 +241,9 @@ py -3.12 -m venv .venv
 ```
 
 ### Paso 4.2. Ejecutar el backend
+<img width="1919" height="1069" alt="Captura de pantalla 2026-12-02 152606" src="https://github.com/user-attachments/assets/c320ed53-d3ae-4155-8b63-f36768769429" />
+FUE EXITOSO
+
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
