@@ -196,16 +196,22 @@ ecored-oracle/
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
+
 ## Fase 3. Configurar la conexión a Oracle
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/df37a871-5485-4dfb-8942-7221c15be157" />
 ACA SAQUE LOS DSN DE ORACLE PARA PONERLOS .ENV Y COLOQUE LA CLAVE DE LA db
 
 
 ### Paso 3.1. Obtener la cadena de conexión
+<img width="1919" height="948" alt="Captura de pantalla 2026-12-02 150410" src="https://github.com/user-attachments/assets/4bb54861-d9a1-49ab-a8bc-d553d0f56f9d" />
+ACA LO QUE HICE FUE BUSCAR LOS DSN Y EL TSL
+
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
 
 ### Paso 3.2. Crear el archivo de variables de entorno
+<img width="1919" height="1079" alt="Captura de pantalla 2026-12-02 150001" src="https://github.com/user-attachments/assets/472c75d6-9060-4d9b-82f5-5f0dc876f1ba" />
+ACA LO QUE HICE FUE REEMPLAZAR EL DSN, LA PASSWORD Y TAMBIEN EL NOMBRE 
 
 ```powershell
 Copy-Item .env.example .env
